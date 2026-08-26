@@ -1,6 +1,6 @@
 [project]
 name = "cms-api"
-version = "1.56.0"
+version = "1.56.1"
 description = "Cms — backend API del ecosistema MapaMex (admin, Visor, SIEEJ)."
 authors = [{name = "Edgar Alejandro Villarreal Padilla", email = "edgar.villarreal@mapamex.com"}]
 requires-python = ">=3.12"
