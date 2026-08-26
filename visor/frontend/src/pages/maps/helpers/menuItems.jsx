@@ -26,6 +26,8 @@ const THEME_ICON_MAP = {
     'Gobierno y Ciudadanía': 'gobierno',
     'Raster (Clima)': 'raster',
     'Mundial': 'mundial',
+    'Territorio': 'territorio',
+    'Electoral': 'electoral',
 };
 
 const MenuButton = ({ icon, imageUrl, label, isHovered, hasActiveLayers = false, isMenuOpen = false, categoryId = null, iconOverrides = null, hasUnseenBadge = false, isRow = false }) => {
