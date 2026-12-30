@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import threading
 import time
 from dataclasses import dataclass
@@ -92,6 +93,7 @@ def _visible_prefix(plain_key: str) -> str:
 def _build_cache_key(plain_key: str, origin: Optional[str], requested_layers: list[str]) -> tuple:
     return (
         _visible_prefix(plain_key),
+        hashlib.sha256(plain_key.encode('utf-8')).hexdigest(),
         origin or '',
         tuple(sorted(requested_layers or [])),
     )

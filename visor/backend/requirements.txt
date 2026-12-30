@@ -13,5 +13,6 @@ apscheduler
 rich
 pytz
 fastmcp
+httpx
 prometheus-fastapi-instrumentator
 boto3
